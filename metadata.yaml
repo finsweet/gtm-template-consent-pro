@@ -1,6 +1,9 @@
 homepage: "https://consentpro.com"
 documentation: "https://docs.consentpro.com/v2/google-tag-manager-setup"
 versions:
+  - sha: Removed "by Finsweet" from the template's displayName.
+    changeNotes: |
+      Brand renamed to "Consent Pro".
   - sha: 8a551897e5bfdecf03de59fa00058be442b7ac29
     changeNotes: |
       Initial Community Template Gallery release.
